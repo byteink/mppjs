@@ -18,19 +18,10 @@
   "name":"[Lorg.mpxj.DataType;"
 },
 {
-  "name":"[Lorg.mpxj.DateOrder;"
-},
-{
   "name":"[Lorg.mpxj.DayType;"
 },
 {
   "name":"[Lorg.mpxj.EarnedValueMethod;"
-},
-{
-  "name":"[Lorg.mpxj.ProjectDateFormat;"
-},
-{
-  "name":"[Lorg.mpxj.ProjectTimeFormat;"
 },
 {
   "name":"[Lorg.mpxj.RecurrenceType;"
@@ -48,49 +39,7 @@
   "name":"[Lorg.mpxj.TimeUnit;"
 },
 {
-  "name":"[Lorg.mpxj.ViewType;"
-},
-{
   "name":"[Lorg.mpxj.WorkGroup;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.BackgroundPattern;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.ChartPattern;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.ColorType;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.GanttBarDateFormat;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.GanttBarMiddleShape;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.GanttBarShowForTasks;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.GanttBarStartEndShape;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.GanttBarStartEndType;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.LineStyle;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.LinkStyle;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.NonWorkingTimeStyle;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.TimescaleAlignment;"
-},
-{
-  "name":"[Lorg.mpxj.mpp.TimescaleFormat;"
 },
 {
   "name":"com.sun.org.apache.xerces.internal.jaxp.datatype.DatatypeFactoryImpl",
@@ -127,10 +76,6 @@
 {
   "name":"java.lang.annotation.Annotation",
   "methods":[{"name":"annotationType","parameterTypes":[] }]
-},
-{
-  "name":"java.util.concurrent.atomic.AtomicReference",
-  "fields":[{"name":"value"}]
 },
 {
   "name":"org.glassfish.jaxb.core.v2.model.nav.ReflectionNavigator",
@@ -613,13 +558,5 @@
 },
 {
   "name":"sun.reflect.Reflection"
-},
-{
-  "name":"sun.security.provider.NativePRNG",
-  "methods":[{"name":"<init>","parameterTypes":["java.security.SecureRandomParameters"] }]
-},
-{
-  "name":"sun.security.provider.SHA",
-  "methods":[{"name":"<init>","parameterTypes":[] }]
 }
 ]
